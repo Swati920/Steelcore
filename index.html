@@ -1,0 +1,316 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>SteelCore — Raw Metal Trading</title>
+
+  <!-- Tailwind CSS -->
+  <script src="https://cdn.tailwindcss.com"></script>
+
+  <!-- Google Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=DM+Sans:wght@300;400;500;600&display=swap" rel="stylesheet"/>
+
+  <!-- Custom CSS -->
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+
+  <!-- ══════════════════════════════
+       NAVBAR
+  ══════════════════════════════ -->
+  <nav id="navbar">
+    <div class="brand">STEEL<span>CORE</span></div>
+
+    <ul id="navMenu">
+      <li><a href="#home">Home</a></li>
+      <li><a href="#services">Services</a></li>
+      <li><a href="#team">Team</a></li>
+      <li><a href="#contact">Contact</a></li>
+      <li><a href="#contact" class="nav-cta">Get Quote</a></li>
+    </ul>
+
+    <div class="hamburger" id="hamburger" onclick="toggleMenu()">
+      <span></span>
+      <span></span>
+      <span></span>
+    </div>
+  </nav>
+
+  <!-- ══════════════════════════════
+       SECTION 1 — HERO
+  ══════════════════════════════ -->
+  <section id="home">
+    <div class="hero-bg"></div>
+
+    <div class="hero-content">
+      <div class="hero-eyebrow">Raw Metal Trading Co.</div>
+
+      <h1 class="hero-title">
+        FORGED<br>IN <span class="accent">STEEL.</span><br>BUILT TO<br>LAST.
+      </h1>
+
+      <p class="hero-sub">
+        We source, process, and deliver premium raw metals — from scrap to structured
+        steel — for industries that demand nothing but the best.
+      </p>
+
+      <div class="hero-btns">
+        <a href="#contact" class="btn-primary">Request a Quote</a>
+        <a href="#services" class="btn-outline">Our Services</a>
+      </div>
+
+      <!-- Stat Cards -->
+      <div class="stats-row fade-up">
+        <div class="stat-card">
+          <div class="stat-num">18+</div>
+          <div class="stat-label">Years Active</div>
+        </div>
+        <div class="stat-card">
+          <div class="stat-num">5K+</div>
+          <div class="stat-label">Tons Traded</div>
+        </div>
+        <div class="stat-card">
+          <div class="stat-num">120+</div>
+          <div class="stat-label">Clients Served</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ══════════════════════════════
+       SECTION 2 — SERVICES
+  ══════════════════════════════ -->
+  <section id="services">
+    <div class="section-label">What We Do</div>
+    <h2 class="section-title">OUR SERVICES</h2>
+    <p class="section-sub">
+      From raw collection to refined delivery — end-to-end metal supply chain
+      solutions tailored to your needs.
+    </p>
+    <div class="divider"></div>
+
+    <div class="services-grid fade-up">
+
+      <div class="service-card">
+        <div class="service-icon">🏗️</div>
+        <div class="service-title">Raw Material Sourcing</div>
+        <p class="service-desc">
+          We identify and acquire high-grade ferrous and non-ferrous metals directly
+          from industrial sites, demolition projects, and verified suppliers.
+        </p>
+      </div>
+
+      <div class="service-card">
+        <div class="service-icon">⚙️</div>
+        <div class="service-title">Metal Processing</div>
+        <p class="service-desc">
+          Cutting, shearing, and sorting of raw metal into market-ready grades.
+          Our facility handles bulk volumes with precision and efficiency.
+        </p>
+      </div>
+
+      <div class="service-card">
+        <div class="service-icon">🚚</div>
+        <div class="service-title">Logistics & Delivery</div>
+        <p class="service-desc">
+          Fleet-backed transportation with real-time tracking. We deliver bulk
+          metal consignments across the region — on time, every time.
+        </p>
+      </div>
+
+      <div class="service-card">
+        <div class="service-icon">📊</div>
+        <div class="service-title">Market Advisory</div>
+        <p class="service-desc">
+          Live pricing insights, market trend analysis, and procurement strategy
+          support to help you buy smart and sell at peak value.
+        </p>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ══════════════════════════════
+       SECTION 3 — TEAM
+  ══════════════════════════════ -->
+  <section id="team">
+    <div class="section-label">The People</div>
+    <h2 class="section-title">MEET THE TEAM</h2>
+    <p class="section-sub">
+      Decades of combined expertise in metal trading, logistics, and industrial
+      supply chains.
+    </p>
+    <div class="divider"></div>
+
+    <div class="team-grid fade-up">
+
+      <div class="team-card">
+        <div class="avatar-wrap">RK</div>
+        <div class="team-name">Rajesh Kumar</div>
+        <div class="team-role">Founder & CEO</div>
+        <p class="team-bio">
+          20+ years in scrap metal trading. Built SteelCore from a single yard
+          to a regional powerhouse.
+        </p>
+      </div>
+
+      <div class="team-card">
+        <div class="avatar-wrap">PM</div>
+        <div class="team-name">Priya Menon</div>
+        <div class="team-role">Operations Head</div>
+        <p class="team-bio">
+          Oversees procurement pipelines and warehouse operations across
+          3 facilities.
+        </p>
+      </div>
+
+      <div class="team-card">
+        <div class="avatar-wrap">AV</div>
+        <div class="team-name">Arjun Verma</div>
+        <div class="team-role">Sales Director</div>
+        <p class="team-bio">
+          Manages key accounts and drives B2B partnerships with manufacturers
+          and contractors.
+        </p>
+      </div>
+
+      <div class="team-card">
+        <div class="avatar-wrap">NS</div>
+        <div class="team-name">Nisha Shah</div>
+        <div class="team-role">Logistics Manager</div>
+        <p class="team-bio">
+          Coordinates fleet dispatch, delivery scheduling, and last-mile
+          efficiency across all orders.
+        </p>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ══════════════════════════════
+       SECTION 4 — CONTACT
+  ══════════════════════════════ -->
+  <section id="contact">
+    <div class="section-label">Reach Out</div>
+    <h2 class="section-title">GET IN TOUCH</h2>
+    <p class="section-sub">
+      Looking to source metal or discuss a bulk order? Fill out the form and
+      our team will respond within 24 hours.
+    </p>
+    <div class="divider"></div>
+
+    <div class="contact-wrap fade-up">
+
+      <!-- Left — Info -->
+      <div class="contact-info">
+        <h3>Contact Details</h3>
+        <p>We're available Monday–Saturday, 9AM to 6PM IST.</p>
+
+        <div class="info-item">
+          <div class="info-icon">📍</div>
+          <div class="info-text">
+            <strong>Address</strong>
+            Industrial Area, Phase 2,<br>Chennai, Tamil Nadu – 600096
+          </div>
+        </div>
+
+        <div class="info-item">
+          <div class="info-icon">📞</div>
+          <div class="info-text">
+            <strong>Phone</strong>
+            +91 98400 00000
+          </div>
+        </div>
+
+        <div class="info-item">
+          <div class="info-icon">✉️</div>
+          <div class="info-text">
+            <strong>Email</strong>
+            info@steelcore.in
+          </div>
+        </div>
+
+        <div class="info-item">
+          <div class="info-icon">🕐</div>
+          <div class="info-text">
+            <strong>Hours</strong>
+            Mon – Sat: 9:00 AM – 6:00 PM
+          </div>
+        </div>
+      </div>
+
+      <!-- Right — Form -->
+      <div>
+        <!-- Success Banner -->
+        <div class="success-banner" id="successBanner">
+          <span>✅</span>
+          <div><strong>Message sent!</strong> We'll get back to you within 24 hours.</div>
+        </div>
+
+        <form class="contact-form" id="contactForm" novalidate>
+
+          <div class="form-row">
+            <div class="field">
+              <label for="name">Full Name *</label>
+              <input type="text" id="name" name="name" placeholder="Rajesh Kumar" />
+              <span class="error-msg" id="nameErr">Please enter your name.</span>
+            </div>
+            <div class="field">
+              <label for="email">Email Address *</label>
+              <input type="email" id="email" name="email" placeholder="you@company.com" />
+              <span class="error-msg" id="emailErr">Please enter a valid email.</span>
+            </div>
+          </div>
+
+          <div class="form-row">
+            <div class="field">
+              <label for="phone">Phone Number</label>
+              <input type="tel" id="phone" name="phone" placeholder="+91 98400 XXXXX" />
+            </div>
+            <div class="field">
+              <label for="material">Material Type</label>
+              <select id="material" name="material">
+                <option value="">— Select —</option>
+                <option>Scrap Steel</option>
+                <option>Cast Iron</option>
+                <option>Aluminium</option>
+                <option>Copper</option>
+                <option>Stainless Steel</option>
+                <option>Other</option>
+              </select>
+            </div>
+          </div>
+
+          <div class="field">
+            <label for="message">Message *</label>
+            <textarea id="message" name="message"
+              placeholder="Tell us about your requirements — quantity, grade, timeline…">
+            </textarea>
+            <span class="error-msg" id="messageErr">Please enter a message.</span>
+          </div>
+
+          <button type="submit" class="form-submit" id="submitBtn">
+            Send Message →
+          </button>
+
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- ══════════════════════════════
+       FOOTER
+  ══════════════════════════════ -->
+  <footer>
+    <div class="brand">STEEL<span>CORE</span></div>
+    <p>© 2025 SteelCore Raw Metal Trading. All rights reserved.</p>
+    <p class="footer-location">Chennai, Tamil Nadu, India</p>
+  </footer>
+
+  <!-- Custom JS -->
+  <script src="https://www.google.com/recaptcha/api.js?render=YOUR_SITE_KEY"></script>
+  <script src="js/main.js"></script>
+  
+</body>
+</html>
